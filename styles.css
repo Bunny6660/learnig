@@ -1,0 +1,49 @@
+body {
+    margin: 0 0 auto 0;
+    font-size: large;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#container {
+    display: flex;
+  flex-direction: column;
+  align-items: center; 
+    padding: 16px 8px 20px 8px;
+    background: rgb(51, 2, 167);
+    color: aliceblue;
+    margin-bottom: 25px;
+}
+
+button {
+    margin-top: 20px;
+    font-size: large;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 25px;
+}
+
+
+
+#input-el {
+    text-align: center;
+    color: aliceblue;
+    font-family: inherit;
+    font-size: 50px;
+    background: rgb(51, 2, 167);
+    border: 1px solid gray;
+    border-radius: 4px;
+  width: 120px;
+  height: 70px;
+  /* Ensure the box model includes padding/border in these dimensions */
+  box-sizing: border-box; 
+}   
+
+
+.sty {
+    margin: 12px auto 2px auto;
+    background: whitesmoke;
+    width: 400px;
+    padding: 5px 15px;
+    border-radius: 6px;
+}
